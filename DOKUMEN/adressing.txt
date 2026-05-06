@@ -1,0 +1,35 @@
+19200 8N1 timeout : 1000ms
+
+
+Slave ID 1 : Arduino Nano
+Read holding register (0x03)
+- 0 start data
+- 1 temperature 1
+- 2 temperature 2
+- 3 water level 1
+- 4 water level 2
+- 5 alarm tempe 1
+- 6 alarm tempe 2
+- 7 alarm water 1
+- 8 alarm water 2
+
+Slave ID 2 : PLC
+Write holding register (0x06)
+- 9 push button auto	-> 100
+- 10 push button manu	-> 101
+- 11 push button valve	-> 102
+- 12 push button coole	-> 103
+- 13 push button pump	-> 104
+- 14 push button heater	-> 105
+- 15 setpoint heater	-> 106
+- 16 nilai Kp		-> 107
+- 17 nilai Ki		-> 108
+- 18 nilai Kd		-> 109
+- 19 temp 1		-> 110
+- 20 temp 2		-> 111
+- 21 water 1		-> 112
+- 22 water 2		-> 113
+- 23 alarm temp 1	-> 114
+- 24 alarm temp 2	-> 115
+- 25 alarm water 1	-> 116
+- 26 alarm water 2	-> 117

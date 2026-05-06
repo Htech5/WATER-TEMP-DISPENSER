@@ -1,0 +1,4 @@
+Panduan PLC sebagai Modbus Master : https://youtu.be/5kNvnQtHxs8?si=axyWc8NMs0-3pnAJ
+
+Panduan konfigurasi Modbus pada PLC :
+https://youtu.be/LmpdV8rr7Z8?si=C_pwEgi5yjyxHaQh
